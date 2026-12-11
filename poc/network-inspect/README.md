@@ -2,6 +2,9 @@
 
 **Status: experimental research PoC. Not part of the product.**
 
+> **Current architecture status:** this README contains historical PoC documentation and parts of its file/test inventory are stale. The current source-level assessment, blocking findings, readiness decision, test plan, and staged implementation roadmap are maintained in [`AUDIT_AND_ROADMAP.md`](./AUDIT_AND_ROADMAP.md). Treat that audit as the current status reference until this README is fully reconciled with the code.
+
+
 - Not sourced by `server-manager.sh`.
 - Not registered in `lib/cli/router.sh`.
 - Does not read, write, or import anything under `lib/`, except an
